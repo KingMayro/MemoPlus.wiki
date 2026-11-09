@@ -6,8 +6,8 @@ This wiki will tell you all you need to know about implementing Memo+, and using
 
 
 ### Versions
-Memo+ Version 6 (Current)
+[Memo+ Version 6 (Current)](https://github.com/KingMayro/MemoPlus/wiki/Memo-Plus-Version-6)
 
 
 ### Branding
-Assets and colors
+[Guidelines and Colors](https://github.com/KingMayro/MemoPlus/wiki/Branding)
