@@ -15,7 +15,7 @@ Example of a permitted modification:<br>
 <img width="600" src="https://github.com/user-attachments/assets/f6228180-5d50-43b2-8f9f-248755d67d45" />
 
 Example of a generally unpermitted modification:<br>
-<img width="600" src="https://github.com/user-attachments/assets/fbf0bb14-82df-4469-bab2-8da313bc1d55" />
+<img width="600" src="https://github.com/user-attachments/assets/70b8734c-6846-4343-b6a0-986e78b7c59e" />
 
 
 
