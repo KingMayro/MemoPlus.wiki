@@ -1,4 +1,4 @@
-Memo+ is a sidecar file format created by King Mayro. It applies color on top of animations created in Flipnote Studio for the DSi (PPM). The format and specification were improved in collaboration with Austin Burk (Sudomemo).
+Memo+ is a sidecar file format created by King Mayro. It applies color on top of animations created in Flipnote Studio for the DSi (PPM). The format and specification were improved in collaboration with [Austin Burk (Sudomemo)](https://www.sudomemo.net).
 
 A Memo+ file uses the `.mplus` file extension. It must have the same base filename as its corresponding PPM file.
 
